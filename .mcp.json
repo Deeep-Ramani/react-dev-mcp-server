@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "react-dev": {
+      "command": "node",
+      "args": ["./dist/index.js", "./tests/fixtures/sample-app"]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "react-dev": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/dist/index.js", "${workspaceFolder}/tests/fixtures/sample-app"]
+    }
+  }
+}
